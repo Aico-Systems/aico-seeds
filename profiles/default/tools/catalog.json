@@ -2,6 +2,7 @@
 	{
 		"organizationId": "_default",
 		"name": "http_request",
+		"reachesPeople": true,
 		"description": "Make HTTP requests to external APIs - one attempt; the status and body come back as the result, a network failure as an error",
 		"category": "network",
 		"icon": "globe",

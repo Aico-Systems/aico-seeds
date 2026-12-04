@@ -16,14 +16,11 @@
 		"config": {
 			"livekit": {
 				"url": null,
-				"wsUrl": null,
 				"publicUrl": null,
 				"publicWsUrl": null,
-				"agentName": null,
-				"agentWorkerQueue": "aico-agent"
+				"agentName": null
 			},
 			"telnyx": {
-				"phoneNumber": null,
 				"sipServer": "sip.telnyx.com",
 				"sipTrunkName": null,
 				"publicHost": null,
