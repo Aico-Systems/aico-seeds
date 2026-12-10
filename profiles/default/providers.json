@@ -1,10 +1,10 @@
 [
 	{
 		"organizationId": "_default",
-		"providerKey": "local-tts-pocket-de",
+		"providerKey": "local-tts-qwen3-tts-0.6b",
 		"priority": 100,
 		"config": {
-			"voice": "juergen"
+			"voice": "ryan"
 		}
 	},
 	{
