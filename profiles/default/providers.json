@@ -64,7 +64,6 @@
 		"priority": 50,
 		"config": {
 			"model": "nova-3",
-			"language": "multi",
 			"smartFormat": false,
 			"punctuate": false,
 			"profanityFilter": false,
@@ -89,10 +88,8 @@
 		"priority": 50,
 		"config": {
 			"model": "solaria-1",
-			"codeSwitching": true,
 			"endpointing": 0.05,
 			"interimResults": true,
-			"translationEnabled": false,
 			"audioEnhancer": false
 		}
 	},
